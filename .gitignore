@@ -1,4 +1,3 @@
-node_modules
 # dependencies installed by npm
 node_modules
 
@@ -15,4 +14,4 @@ css
 .DS_Store
 
 # obsidian files
-.obsidian/
+.obsidian
