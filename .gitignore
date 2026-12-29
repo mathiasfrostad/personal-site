@@ -13,3 +13,6 @@ css
 
 # macOS related files
 .DS_Store
+
+# obsidian files
+.obsidian/
